@@ -1,0 +1,193 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CIET Trophy 2027</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <header class="hero">
+
+        <nav class="navbar">
+            <div class="logo">
+    <img src="handball2.jpg"
+         alt="Handball Logo"
+         class="handball-logo">
+</div>
+
+            <span class="nav-tag">TOURNAMENT REGISTRATION</span>
+        </nav>
+
+        <div class="hero-content">
+
+            <div class="eyebrow">
+                <span class="dot"></span>
+                THE SPIRIT OF THE GAME
+            </div>
+
+            <h1>
+                CIET <span>TROPHY</span><br>
+                2027
+            </h1>
+
+            <p>
+                Bring your team. Bring your energy.
+                Get ready to compete for glory at the
+                CIET Handball Tournament.
+            </p>
+
+            
+        
+    </header>
+
+
+    <!-- Registration Section -->
+    <main class="container">
+
+        <div class="layout">
+
+            <!-- Left Information Card -->
+            <section class="info-card">
+
+                <h2>
+                    One Court.<br>
+                    One Champion.
+                </h2>
+
+                <p>
+                    Make your mark, play with passion
+                    and be part of the excitement.
+                    Register your team for CIET Trophy 2027.
+                </p>
+
+                <div class="sports-image">
+                    <div class="logo">
+    <img src="handball3.png">
+</div>
+                </div>
+
+                
+
+                <ul>
+                    <li>Register Your Team</li>
+                </ul>
+
+            </section>
+
+
+            <!-- Registration Form -->
+            <section class="form-card">
+
+                <div class="form-heading">
+                    <h2>Register Your Team</h2>
+                    <p>Enter your details below to get started.</p>
+                </div>
+
+                <form id="registrationForm">
+
+                    <div class="form-group full">
+                        <label>Team Name *</label>
+                        <input
+                            type="text"
+                            id="team"
+                            placeholder="Enter your team name"
+                            required>
+                    </div>
+
+
+                    <div class="form-row">
+
+                        <div class="form-group">
+                            <label>Captain Name *</label>
+                            <input
+                                type="text"
+                                id="captain"
+                                placeholder="Captain name"
+                                required>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Contact Number *</label>
+                            <input
+                                type="tel"
+                                id="phone"
+                                placeholder="10-digit mobile number"
+                                pattern="[0-9]{10}"
+                                maxlength="10"
+                                required>
+                        </div>
+
+                    </div>
+
+
+                    <div class="form-group">
+                        <label>College / Institution *</label>
+                        <input
+                            type="text"
+                            id="college"
+                            placeholder="Enter college name"
+                            required>
+                    </div>
+
+
+                    <div class="form-row">
+
+                        <div class="form-group">
+                            <label>District *</label>
+                            <input
+                                type="text"
+                                id="district"
+                                placeholder="Enter district"
+                                required>
+                        </div>
+                    </div>
+
+
+                    <div class="confirmation">
+                        <input type="checkbox" id="confirm" required>
+
+                        <label for="confirm">
+                            I confirm that the information provided
+                            above is correct.
+                        </label>
+                    </div>
+
+
+                    <button type="submit" class="submit-btn">
+                        Submit Registration ↗
+                    </button>
+
+                    <p id="message"></p>
+
+                    <p class="small-text">
+                        Registration is subject to tournament confirmation.
+                    </p>
+
+                </form>
+
+            </section>
+
+        </div>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer>
+        Made for the game.
+        <strong>CIET Trophy 2027</strong>
+        | Handball Tournament
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
